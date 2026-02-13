@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italian Astra S.r.l. - Targets & Search Terms</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #1e293b; }
+        .sidebar-icon { font-size: 1.25rem; color: #64748b; cursor: pointer; transition: color 0.2s; }
+        .sidebar-icon:hover { color: #3b82f6; }
+        .sidebar-active { color: #3b82f6; border-right: 3px solid #3b82f6; }
+        .metric-card { border-bottom: 3px solid transparent; transition: all 0.3s; }
+        .metric-card.active { border-bottom: 3px solid #2563eb; background-color: #f1f5f9; }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        
+        /* Custom Multi-select styles */
+        .dropdown-content { display: none; position: absolute; right: 0; top: 110%; background: white; border: 1px solid #e2e8f0; border-radius: 0.5rem; box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1); z-index: 50; width: 280px; }
+        .dropdown-content.show { display: block; }
+    </style>
+</head>
+<body class="flex h-screen overflow-hidden">
+
+    <!-- Sidebar -->
+    <aside class="w-16 bg-white border-r border-slate-200 flex flex-col items-center py-4 gap-8 shrink-0">
+        <div class="bg-blue-600 w-8 h-8 rounded flex items-center justify-center text-white font-bold">B</div>
+        <div class="flex flex-col gap-6">
+            <i class="fa-solid fa-house sidebar-icon"></i>
+            <i class="fa-solid fa-chart-line sidebar-icon sidebar-active pr-2"></i>
+            <i class="fa-solid fa-bullseye sidebar-icon"></i>
+            <i class="fa-solid fa-box sidebar-icon"></i>
+            <i class="fa-solid fa-file-invoice sidebar-icon"></i>
+            <i class="fa-solid fa-screwdriver-wrench sidebar-icon"></i>
+        </div>
+        <div class="mt-auto flex flex-col gap-6">
+            <i class="fa-solid fa-circle-question sidebar-icon"></i>
+            <i class="fa-solid fa-moon sidebar-icon"></i>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col overflow-hidden">
+        
+        <!-- Header -->
+        <header class="h-16 bg-white border-b border-slate-200 flex items-center px-6 justify-between shrink-0">
+            <div class="flex items-center gap-4">
+                <div class="relative">
+                    <input type="text" placeholder="Press / to search" class="bg-slate-100 border-none rounded-md px-3 py-1.5 text-sm w-64 focus:ring-2 focus:ring-blue-500 outline-none">
+                    <i class="fa-solid fa-search absolute right-3 top-2.5 text-slate-400 text-xs"></i>
+                </div>
+            </div>
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                    <img src="https://ui-avatars.com/api/?name=Admin&background=random" class="w-8 h-8 rounded-full">
+                    <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- Subheader / Navigation -->
+        <nav class="bg-white border-b border-slate-200 px-6 py-2 shrink-0">
+            <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                    <h1 class="font-semibold text-lg">Italian Astra S.r.l....</h1>
+                    <div class="flex items-center gap-2 text-slate-400">
+                        <i class="fa-solid fa-bolt text-green-500"></i>
+                        <i class="fa-solid fa-chart-column"></i>
+                        <i class="fa-solid fa-cloud"></i>
+                        <span class="bg-slate-800 text-white text-[10px] px-1.5 py-0.5 rounded-full">3</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <div class="border rounded px-3 py-1 text-sm bg-white flex items-center gap-2 text-slate-600">
+                        <i class="fa-regular fa-calendar"></i>
+                        <span>Jan 30 - Feb 12</span>
+                    </div>
+                    <button class="bg-purple-600 text-white text-xs px-3 py-1.5 rounded flex items-center gap-2">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Feature Guide
+                    </button>
+                </div>
+            </div>
+            <div class="flex gap-8 text-sm font-medium text-slate-500">
+                <a href="#" class="hover:text-blue-600">Overview</a>
+                <a href="#" class="hover:text-blue-600">Insights</a>
+                <a href="#" class="hover:text-blue-600">Automation</a>
+                <a href="#" class="hover:text-blue-600">Campaign Manager</a>
+                <a href="#" class="text-blue-600 border-b-2 border-blue-600 pb-2">Targets & Search Terms</a>
+                <a href="#" class="hover:text-blue-600">Stream</a>
+                <a href="#" class="hover:text-blue-600">Marketing Cloud <span class="text-[10px] bg-amber-100 text-amber-600 px-1 rounded">Beta</span></a>
+                <a href="#" class="hover:text-blue-600">History</a>
+            </div>
+        </nav>
+
+        <!-- Scrollable Content Area -->
+        <div class="flex-1 overflow-y-auto p-6 space-y-6 custom-scrollbar">
+            
+            <!-- Filters Row -->
+            <div class="flex flex-wrap items-center gap-4">
+                <div class="flex gap-2">
+                    <button class="px-4 py-1.5 rounded-full border border-blue-600 text-blue-600 text-sm font-medium">Search Term Explorer</button>
+                    <button class="px-4 py-1.5 rounded-full border border-slate-200 text-slate-500 text-sm hover:bg-slate-50">Keyword Targets</button>
+                    <button class="px-4 py-1.5 rounded-full border border-slate-200 text-slate-500 text-sm hover:bg-slate-50">ASIN Targets</button>
+                </div>
+                
+                <!-- Advanced Multi-select Filter -->
+                <div class="ml-auto flex items-center gap-3 relative">
+                    <span class="text-sm font-semibold text-slate-700">Automation Rule:</span>
+                    <button id="multi-rule-btn" class="border border-slate-300 rounded px-3 py-1.5 text-sm bg-white min-w-[240px] flex justify-between items-center hover:border-blue-500">
+                        <span id="selected-rules-text">All Data (Default)</span>
+                        <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                    </button>
+                    
+                    <div id="rule-dropdown" class="dropdown-content">
+                        <div class="p-2 border-b bg-slate-50 text-[10px] font-bold text-slate-400 uppercase tracking-wider">Select Rules</div>
+                        <div class="max-h-64 overflow-y-auto p-2 space-y-1">
+                            <label class="flex items-center gap-2 p-2 hover:bg-slate-50 rounded cursor-pointer">
+                                <input type="checkbox" value="all" checked class="rule-checkbox rounded text-blue-600 focus:ring-blue-500">
+                                <span class="text-sm">All Data (Default)</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-2 hover:bg-slate-50 rounded cursor-pointer">
+                                <input type="checkbox" value="multi-2" class="rule-checkbox rounded text-blue-600 focus:ring-blue-500">
+                                <span class="text-sm">Multi Action Workflow-Feb 03- Auto-2</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-2 hover:bg-slate-50 rounded cursor-pointer">
+                                <input type="checkbox" value="acos-reducer" class="rule-checkbox rounded text-blue-600 focus:ring-blue-500">
+                                <span class="text-sm">ACoS Reducer auto</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-2 hover:bg-slate-50 rounded cursor-pointer">
+                                <input type="checkbox" value="wasted-click" class="rule-checkbox rounded text-blue-600 focus:ring-blue-500">
+                                <span class="text-sm">Wasted Click Eliminator auto</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-2 hover:bg-slate-50 rounded cursor-pointer">
+                                <input type="checkbox" value="multi-1" class="rule-checkbox rounded text-blue-600 focus:ring-blue-500">
+                                <span class="text-sm">Multi Action Workflow-Feb 03(1)</span>
+                            </label>
+                            <label class="flex items-center gap-2 p-2 hover:bg-slate-50 rounded cursor-pointer">
+                                <input type="checkbox" value="multi-auto" class="rule-checkbox rounded text-blue-600 focus:ring-blue-500">
+                                <span class="text-sm">Multi Action Workflow-Feb 03- Auto</span>
+                            </label>
+                        </div>
+                        <div class="p-2 border-t flex justify-end">
+                            <button id="apply-filter" class="bg-blue-600 text-white px-3 py-1 rounded text-xs font-bold">Apply Filters</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Metrics Cards -->
+            <div class="bg-white border border-slate-200 rounded-lg grid grid-cols-4 overflow-hidden shadow-sm">
+                <div class="p-6 border-r border-slate-200 metric-card active">
+                    <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Ad Spend</p>
+                    <h2 id="card-spend" class="text-2xl font-bold mt-1">€735.71</h2>
+                </div>
+                <div class="p-6 border-r border-slate-200 metric-card">
+                    <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Impressions</p>
+                    <h2 id="card-impressions" class="text-2xl font-bold mt-1">24.64K</h2>
+                </div>
+                <div class="p-6 border-r border-slate-200 metric-card">
+                    <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">ACoS</p>
+                    <h2 id="card-acos" class="text-2xl font-bold mt-1">135.11%</h2>
+                </div>
+                <div class="p-6 metric-card">
+                    <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Ad Revenue</p>
+                    <h2 id="card-revenue" class="text-2xl font-bold mt-1">€544.52</h2>
+                </div>
+            </div>
+
+            <!-- Chart Container -->
+            <div class="bg-white border border-slate-200 rounded-lg p-6 shadow-sm">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-2 text-xs font-medium text-slate-500">
+                        <span class="w-2 h-2 rounded-full bg-orange-400"></span> Ad Spend
+                    </div>
+                    <select class="border rounded px-2 py-1 text-xs text-slate-500">
+                        <option>Current Metrics</option>
+                    </select>
+                </div>
+                <div class="h-64">
+                    <canvas id="mainChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Table Section -->
+            <div class="bg-white border border-slate-200 rounded-lg overflow-hidden shadow-sm">
+                <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50">
+                    <div class="flex gap-4">
+                        <div class="flex items-center gap-1 text-xs text-slate-600 border rounded px-2 py-1 bg-white">Match Type: <span class="font-bold">None</span> <i class="fa-solid fa-filter"></i></div>
+                        <div class="flex items-center gap-1 text-xs text-slate-600 border rounded px-2 py-1 bg-white">Type: <span class="font-bold">None</span> <i class="fa-solid fa-filter"></i></div>
+                    </div>
+                    <div class="flex gap-2">
+                        <button class="bg-slate-200 text-slate-500 px-3 py-1 rounded text-xs font-bold cursor-not-allowed">Mark Negative</button>
+                        <button class="bg-blue-50 text-blue-600 px-3 py-1 rounded text-xs font-bold border border-blue-200">Add Tags</button>
+                    </div>
+                </div>
+                
+                <div class="overflow-x-auto custom-scrollbar">
+                    <table class="w-full text-left text-sm whitespace-nowrap">
+                        <thead class="bg-slate-50 border-b border-slate-200 text-[11px] text-slate-400 uppercase tracking-wider font-bold">
+                            <tr>
+                                <th class="p-4"><input type="checkbox"></th>
+                                <th class="p-4">Search Term</th>
+                                <th class="p-4">Match Type</th>
+                                <th class="p-4">Impressions <i class="fa-solid fa-arrow-down ml-1"></i></th>
+                                <th class="p-4">Clicks</th>
+                                <th class="p-4">Sales</th>
+                                <th class="p-4">Spend</th>
+                                <th class="p-4">ACoS</th>
+                                <th class="p-4">CVR</th>
+                                <th class="p-4 text-center">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            <!-- Rows injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        // Mock data associated with the requested filters
+        const automationData = {
+            "all": {
+                metrics: { spend: "€735.71", impressions: "24.64K", acos: "135.11%", revenue: "€544.52" },
+                chart: [48, 49, 51, 52, 51, 46, 47, 58, 55, 54, 61, 71, 62],
+                table: [
+                    { term: "probiotici donna", type: "Exact", imp: "6.31K", clicks: "35", sales: "€64.05", spend: "€36.56", acos: "57.08%", cvr: "8.57%" },
+                    { term: "probiotici", type: "Exact", imp: "5.46K", clicks: "29", sales: "€64.05", spend: "€33.82", acos: "52.8%", cvr: "10.34%" },
+                    { term: "fermenti lattici bambini", type: "Exact", imp: "4.04K", clicks: "23", sales: "€0", spend: "€35.68", acos: "0%", cvr: "0%" },
+                    { term: "probiotici donna", type: "Phrase", imp: "2.35K", clicks: "21", sales: "€21.35", spend: "€38.1", acos: "178.45%", cvr: "4.76%" },
+                    { term: "probiotici bambini", type: "Exact", imp: "715", clicks: "5", sales: "€18.17", spend: "€6.64", acos: "36.54%", cvr: "20%" }
+                ]
+            },
+            "multi-2": {
+                metrics: { spend: "€142.10", impressions: "4.21K", acos: "28.50%", revenue: "€498.60" },
+                chart: [10, 12, 8, 15, 12, 11, 14, 16, 15, 18, 14, 12, 10],
+                table: [
+                    { term: "multi-vitamins auto", type: "Exact", imp: "1.2K", clicks: "12", sales: "€120.00", spend: "€34.20", acos: "28.5%", cvr: "12%" },
+                    { term: "integratori donna", type: "Phrase", imp: "3.01K", clicks: "18", sales: "€378.60", spend: "€107.90", acos: "28.5%", cvr: "15%" }
+                ]
+            },
+            "acos-reducer": {
+                metrics: { spend: "€38.50", impressions: "1.1K", acos: "12.4%", revenue: "€310.20" },
+                chart: [5, 4, 3, 4, 3, 2, 3, 4, 3, 3, 2, 2, 1],
+                table: [
+                    { term: "low acos target", type: "Exact", imp: "800", clicks: "4", sales: "€210.20", spend: "€18.50", acos: "8.8%", cvr: "25%" },
+                    { term: "efficient keyword", type: "Phrase", imp: "300", clicks: "2", sales: "€100.00", spend: "€20.00", acos: "20%", cvr: "10%" }
+                ]
+            },
+            "wasted-click": {
+                metrics: { spend: "€0.00", impressions: "0", acos: "0%", revenue: "€0.00" },
+                chart: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                table: []
+            },
+            "multi-1": {
+                metrics: { spend: "€215.30", impressions: "8.4K", acos: "45.2%", revenue: "€476.32" },
+                chart: [20, 22, 18, 15, 25, 24, 28, 30, 22, 18, 20, 21, 19],
+                table: [
+                    { term: "search test 01", type: "Phrase", imp: "4.2K", clicks: "45", sales: "€200", spend: "€90.30", acos: "45.1%", cvr: "6%" },
+                    { term: "search test 02", type: "Exact", imp: "4.2K", clicks: "40", sales: "€276.32", spend: "€125", acos: "45.2%", cvr: "5%" }
+                ]
+            },
+            "multi-auto": {
+                metrics: { spend: "€95.20", impressions: "2.1K", acos: "18.2%", revenue: "€523.00" },
+                chart: [8, 9, 7, 6, 8, 9, 10, 11, 8, 7, 8, 9, 8],
+                table: [
+                    { term: "auto rule test", type: "Exact", imp: "2.1K", clicks: "20", sales: "€523.00", spend: "€95.20", acos: "18.2%", cvr: "14%" }
+                ]
+            }
+        };
+
+        // Standard Dates for X-Axis
+        const labels = ['30-Jan', '31-Jan', '01-Feb', '02-Feb', '03-Feb', '04-Feb', '05-Feb', '06-Feb', '07-Feb', '08-Feb', '09-Feb', '10-Feb', '11-Feb', '12-Feb'];
+
+        let chart;
+
+        // Helpers for aggregation
+        function parseCurrency(str) {
+            return parseFloat(str.replace('€', '').replace(',', '')) || 0;
+        }
+
+        function parseK(str) {
+            if (typeof str !== 'string') return parseFloat(str) || 0;
+            if (str.endsWith('K')) return parseFloat(str.replace('K', '')) * 1000;
+            return parseFloat(str) || 0;
+        }
+
+        function formatCurrency(val) {
+            return '€' + val.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+        }
+
+        function formatK(val) {
+            if (val >= 1000) return (val / 1000).toFixed(2) + 'K';
+            return val.toString();
+        }
+
+        function initChart() {
+            const ctx = document.getElementById('mainChart').getContext('2d');
+            chart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Ad Spend',
+                        data: Array(14).fill(0),
+                        borderColor: '#fb923c',
+                        backgroundColor: 'rgba(251, 146, 60, 0.1)',
+                        borderWidth: 2,
+                        tension: 0.4,
+                        fill: true,
+                        pointRadius: 0,
+                        pointHoverRadius: 5
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        y: { 
+                            beginAtZero: true,
+                            grid: { color: '#f1f5f9' },
+                            ticks: { 
+                                callback: value => '€' + value,
+                                color: '#94a3b8',
+                                font: { size: 10 }
+                            }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: { color: '#94a3b8', font: { size: 10 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        function updateDashboard(ruleKeys) {
+            if (!ruleKeys || ruleKeys.length === 0) ruleKeys = ['all'];
+
+            let totalSpend = 0;
+            let totalImpressions = 0;
+            let totalRevenue = 0;
+            let aggregatedChart = Array(14).fill(0);
+            let aggregatedTable = [];
+
+            ruleKeys.forEach(key => {
+                const data = automationData[key];
+                if (!data) return;
+
+                totalSpend += parseCurrency(data.metrics.spend);
+                totalImpressions += parseK(data.metrics.impressions);
+                totalRevenue += parseCurrency(data.metrics.revenue);
+                
+                // Aggregating chart data
+                data.chart.forEach((val, i) => {
+                    if (i < aggregatedChart.length) aggregatedChart[i] += val;
+                });
+
+                // Aggregating table data
+                aggregatedTable = [...aggregatedTable, ...data.table];
+            });
+
+            // Calculate aggregated ACoS
+            const totalAcos = totalRevenue > 0 ? (totalSpend / totalRevenue * 100).toFixed(2) + '%' : '0%';
+
+            // Update Metrics
+            document.getElementById('card-spend').innerText = formatCurrency(totalSpend);
+            document.getElementById('card-impressions').innerText = formatK(totalImpressions);
+            document.getElementById('card-acos').innerText = totalAcos;
+            document.getElementById('card-revenue').innerText = formatCurrency(totalRevenue);
+
+            // Update Chart
+            chart.data.datasets[0].data = aggregatedChart;
+            chart.update();
+
+            // Update Table
+            const tbody = document.getElementById('table-body');
+            tbody.innerHTML = '';
+
+            if (aggregatedTable.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="10" class="p-8 text-center text-slate-400">No data found for this selection.</td></tr>`;
+            } else {
+                aggregatedTable.forEach(row => {
+                    const tr = document.createElement('tr');
+                    tr.className = "border-b border-slate-100 hover:bg-slate-50 transition-colors";
+                    tr.innerHTML = `
+                        <td class="p-4"><input type="checkbox"></td>
+                        <td class="p-4 font-medium text-blue-600 cursor-pointer hover:underline">${row.term}</td>
+                        <td class="p-4"><span class="bg-slate-100 px-2 py-0.5 rounded text-[10px] uppercase font-bold text-slate-500">${row.type}</span></td>
+                        <td class="p-4 font-semibold">${row.imp}</td>
+                        <td class="p-4">${row.clicks}</td>
+                        <td class="p-4">${row.sales}</td>
+                        <td class="p-4">${row.spend}</td>
+                        <td class="p-4">${row.acos}</td>
+                        <td class="p-4">${row.cvr}</td>
+                        <td class="p-4 text-center">
+                            <button class="text-slate-400 hover:text-blue-600 border rounded px-2 py-1 text-xs">
+                                Mark Negative <i class="fa-solid fa-chevron-down text-[8px] ml-1"></i>
+                            </button>
+                        </td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+            }
+
+            // Update Button Text
+            const btnText = document.getElementById('selected-rules-text');
+            if (ruleKeys.includes('all')) {
+                btnText.innerText = 'All Data (Default)';
+            } else if (ruleKeys.length === 1) {
+                const label = document.querySelector(`.rule-checkbox[value="${ruleKeys[0]}"]`).nextElementSibling.innerText;
+                btnText.innerText = label;
+            } else {
+                btnText.innerText = `${ruleKeys.length} Rules Selected`;
+            }
+        }
+
+        window.onload = () => {
+            initChart();
+            updateDashboard(['all']);
+
+            const dropdownBtn = document.getElementById('multi-rule-btn');
+            const dropdownMenu = document.getElementById('rule-dropdown');
+            const applyBtn = document.getElementById('apply-filter');
+            const checkboxes = document.querySelectorAll('.rule-checkbox');
+
+            // Toggle dropdown
+            dropdownBtn.onclick = (e) => {
+                e.stopPropagation();
+                dropdownMenu.classList.toggle('show');
+            };
+
+            // Close when clicking outside
+            document.onclick = (e) => {
+                if (!dropdownMenu.contains(e.target) && !dropdownBtn.contains(e.target)) {
+                    dropdownMenu.classList.remove('show');
+                }
+            };
+
+            // Logical handling for "All Data"
+            checkboxes.forEach(cb => {
+                cb.onchange = () => {
+                    if (cb.value === 'all' && cb.checked) {
+                        // If "All" is selected, uncheck everything else
+                        checkboxes.forEach(other => { if(other !== cb) other.checked = false; });
+                    } else if (cb.checked) {
+                        // If something else is selected, uncheck "All"
+                        const allCb = Array.from(checkboxes).find(x => x.value === 'all');
+                        allCb.checked = false;
+                    }
+                };
+            });
+
+            applyBtn.onclick = () => {
+                const selected = Array.from(checkboxes)
+                    .filter(cb => cb.checked)
+                    .map(cb => cb.value);
+                
+                updateDashboard(selected);
+                dropdownMenu.classList.remove('show');
+            };
+        };
+    </script>
+</body>
+</html>
